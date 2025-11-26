@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Tic Tac Toe — Real-Time</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+</head>
+<body>
+
+<div class="card">
+  <h2>Real-Time Tic Tac Toe</h2>
+
+  <div class="row">
+    <input id="myName" placeholder="Your name">
+    <input id="roomId" placeholder="Room ID">
+    <button id="joinBtn">Join Room</button>
+  </div>
+
+  <div class="row stats" id="stats"></div>
+
+  <h3 id="status">Waiting…</h3>
+
+  <div class="grid" id="grid"></div>
+
+  <button id="resetBtn">Reset</button>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
